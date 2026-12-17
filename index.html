@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apa Aja - Solusi Tugas & Akademik Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <img src="logo.jpeg" alt="Logo Apa Aja" class="logo-img">
+                <span>Apa Aja</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#beranda">Beranda</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#keunggulan">Keunggulan</a>
+                <a href="#pesan">Pesan</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="beranda" class="hero">
+        <div class="container hero-container">
+            <div>
+                <h1>Tugas Menumpuk? Serahkan ke <span>Apa Aja</span>!</h1>
+                <p>Partner andalan pelajar dan mahasiswa untuk menyelesaikan desain, PPT, makalah, editing video, tugas sekolah & kuliah, hingga laporan PKL secara cepat dan rapi.</p>
+                <a href="#pesan" class="btn btn-primary">Pesan Sekarang</a>
+            </div>
+            <div class="logo-card">
+                <img src="logo.jpeg" alt="Apa Aja Logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="section">
+        <div class="container">
+            <h2 class="section-title">Layanan Kami</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>🎨 Desain</h3>
+                    <p>Poster, infografis, banner, dan kebutuhan visual kreatif lainnya.</p>
+                </div>
+                <div class="card">
+                    <h3>📊 PowerPoint (PPT)</h3>
+                    <p>Slide presentasi estetik, rapi, dan mudah dipahami.</p>
+                </div>
+                <div class="card">
+                    <h3>📝 Makalah</h3>
+                    <p>Penulisan makalah, esai, dan karya tulis sesuai format.</p>
+                </div>
+                <div class="card">
+                    <h3>🎬 Editing Video</h3>
+                    <p>Edit video tugas, presentasi, atau konten kreatif dengan transisi pas.</p>
+                </div>
+                <div class="card">
+                    <h3>📚 Tugas Sekolah & Kuliah</h3>
+                    <p>Latihan soal, resume, tugas harian, hingga proyek akademik.</p>
+                </div>
+                <div class="card">
+                    <h3>📑 Laporan PKL</h3>
+                    <p>Penyusunan dan perapian laporan PKL sesuai pedoman instansi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan -->
+    <section id="keunggulan" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Kenapa Memilih Apa Aja?</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>01. Privasi Aman</h3>
+                    <p>Data dan file tugas 100% dirahasiakan.</p>
+                </div>
+                <div class="card">
+                    <h3>02. Bebas Revisi</h3>
+                    <p>Garansi revisi jika kurang sesuai arahan.</p>
+                </div>
+                <div class="card">
+                    <h3>03. Harga Pelajar</h3>
+                    <p>Transparan dan sesuai tingkat kesulitan.</p>
+                </div>
+                <div class="card">
+                    <h3>04. Tepat Waktu</h3>
+                    <p>Selesai rapi sebelum deadline tiba.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Pemesanan -->
+    <section id="pesan" class="section">
+        <div class="container order-box">
+            <div>
+                <h2>Siap Selesaikan Tugasmu?</h2>
+                <p>Isi form ini untuk langsung terhubung ke WhatsApp admin <strong>Apa Aja</strong> (+62 812-3787-7582).</p>
+            </div>
+            <form class="order-form" id="orderForm">
+                <input type="text" id="nama" placeholder="Nama Lengkap" required>
+                <select id="layananPilih" required>
+                    <option value="Desain">Desain</option>
+                    <option value="PowerPoint (PPT)">PowerPoint (PPT)</option>
+                    <option value="Makalah">Makalah</option>
+                    <option value="Editing Video">Editing Video</option>
+                    <option value="Tugas Sekolah & Kuliah">Tugas Sekolah & Kuliah</option>
+                    <option value="Laporan PKL">Laporan PKL</option>
+                </select>
+                <input type="date" id="deadline" required>
+                <textarea id="detail" rows="3" placeholder="Jelaskan detail tugas kamu..." required></textarea>
+                <button type="submit" class="btn btn-primary btn-block">Kirim via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Apa Aja | WhatsApp: +62 812-3787-7582</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
